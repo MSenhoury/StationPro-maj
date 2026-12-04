@@ -3,5 +3,13 @@
   "url": "https://raw.githubusercontent.com/MSenhoury/StationPro-maj/main/app-5.35.bin",
   "sig": "Bpma5qwJfDAR6U77VYfh3wtOl45xzMe6LeireqCb0tLKiuzCC3l1IUnJuRXSPM5LQV/fSy4Nlfpur52y8b9fDQ==",
   "notes": "",
-  "min": "1.91"
+  "min": "1.91",
+  "exe": {
+    "version": "5.35.0",
+    "url": "https://raw.githubusercontent.com/MSenhoury/StationPro-maj/main/StationPro-Essai_5.35.0_x64-setup.exe",
+    "sig": "mYC7pDrgOx5/PfCrfqO4jYdQwX4TYNs+pAp3HGzCip9y2wz4P/SZVHpY91Ge4BBEGOCZoKZAP2WNw/CPkO1PDg==",
+    "sigvc": "GpJ7oLRaqHCkM3n0i/wkXwbC0OVoZZZZkr3mF9MESMox8KqkQ02bPJ5S/hcpw/9vbdQImSnCtrTTecpX7niqDg==",
+    "taille": 7219869,
+    "sha256": "57d4455322a72b564b1d8ec22282b3c48bb10cbb662dc4ca38742d1e50ac3848"
+  }
 }
