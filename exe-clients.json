@@ -1,9 +1,9 @@
 {
-  "version": "5.34.0",
+  "version": "5.35.0",
   "canal": "clients",
-  "url": "https://raw.githubusercontent.com/MSenhoury/StationPro-maj/main/StationPro_5.34.0_x64-setup.exe",
-  "sig": "JoN8zRVn7E8N6XtkB6HFgADcf+3kjBb12wn9GJjEHUGEdArHQ0vPMRr0AdmPfDHCgHbZ9Xyhm4pX9/+OIWu2CQ==",
-  "sigvc": "ywXMjZXjTf6ysDxu8bU1uqh1sBJ7il9h7NibL/IW8G2ay/rVPrn/LH/jp/xH+7Eem3I86V+X3+RvfEaaE4rOAQ==",
-  "taille": 7185397,
-  "sha256": "ec315903a5b01daddabd935fdad5c4a8fbedee361fa7c209f8e92e222f7b96be"
+  "url": "https://raw.githubusercontent.com/MSenhoury/StationPro-maj/main/StationPro_5.35.0_x64-setup.exe",
+  "sig": "ExM15Pwf3WD+JWHCL1fqq7rAZDMhJHtyUMH+rAVDFGfhqrkZj1xuW9fOFmT5jqeGYwUQrfhFxWYr88P6hLW+Aw==",
+  "sigvc": "X75bzwXz3M+0z2ep6xq2zAAzJHVzvsR/YtPZVLkTVEAxoDte3cj+TBug1qRFLx3GwZ2NQfpiG6tTBbrSDmAZDg==",
+  "taille": 7221393,
+  "sha256": "d6583e5e821811ac4529badb5c58516c5571388651d8bee8a21e0b586a4a257c"
 }
