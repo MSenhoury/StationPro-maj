@@ -1,7 +1,7 @@
 {
-  "version": "5.36",
-  "url": "https://raw.githubusercontent.com/MSenhoury/StationPro-maj/main/app-5.36.bin",
-  "sig": "nkd2OY8IpU37tjbAkRoWfupAXMYl3Uk8KprXaLCHuzgd3nfHKy2CrxdQ9qTqD9kSnnZcWnbuI4Ny43UopkaiDA==",
+  "version": "5.37",
+  "url": "https://raw.githubusercontent.com/MSenhoury/StationPro-maj/main/app-5.37.bin",
+  "sig": "kkVsKn1XhqfcZj+pSlof+DOdukIP3OIX+AdTw5Cq6bwmUq/bX7YOGHhCCg72VJK2u9hC0aXfmDsExgvHP7GPAQ==",
   "notes": "",
   "min": "1.91"
 }
